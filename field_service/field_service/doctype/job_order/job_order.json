@@ -1,0 +1,186 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": ".{job_date}.-.###",
+ "creation": "2026-05-15 14:49:33.882601",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "client",
+  "customer_address",
+  "column_break_gn9v",
+  "assign_to",
+  "job_date",
+  "job_status",
+  "section_break_reva",
+  "job_start_time",
+  "actual_start_time",
+  "travel_start_time",
+  "column_break_s9w3",
+  "job_end_time",
+  "actual_end_time",
+  "travel_end_time",
+  "section_break_jamx",
+  "job_description",
+  "column_break_bols",
+  "proof_photo",
+  "section_break_cfva",
+  "consumed_items",
+  "section_break_gkvi",
+  "client_remarks",
+  "column_break_9xrw",
+  "client_signature"
+ ],
+ "fields": [
+  {
+   "fieldname": "client",
+   "fieldtype": "Link",
+   "label": "Client",
+   "options": "Customer"
+  },
+  {
+   "fetch_from": "client.primary_address",
+   "fieldname": "customer_address",
+   "fieldtype": "Text Editor",
+   "label": "Customer Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gn9v",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assign_to",
+   "fieldtype": "Link",
+   "label": "Assign To",
+   "options": "User"
+  },
+  {
+   "fieldname": "job_date",
+   "fieldtype": "Date",
+   "label": "Job Date"
+  },
+  {
+   "fieldname": "section_break_reva",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "job_start_time",
+   "fieldtype": "Time",
+   "hide_days": 1,
+   "hide_seconds": 1,
+   "label": "Job Start Time",
+   "options": "HH:MM"
+  },
+  {
+   "fieldname": "job_end_time",
+   "fieldtype": "Time",
+   "label": "Job End Time"
+  },
+  {
+   "fieldname": "actual_start_time",
+   "fieldtype": "Time",
+   "label": "Actual Start Time"
+  },
+  {
+   "fieldname": "actual_end_time",
+   "fieldtype": "Time",
+   "label": "Actual End Time"
+  },
+  {
+   "fieldname": "travel_start_time",
+   "fieldtype": "Time",
+   "label": "Travel Start Time"
+  },
+  {
+   "fieldname": "travel_end_time",
+   "fieldtype": "Time",
+   "label": "Travel End Time"
+  },
+  {
+   "fieldname": "column_break_s9w3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_jamx",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "job_description",
+   "fieldtype": "Small Text",
+   "label": "Job Description"
+  },
+  {
+   "fieldname": "proof_photo",
+   "fieldtype": "Attach Image",
+   "label": "Proof Photo"
+  },
+  {
+   "fieldname": "column_break_bols",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_cfva",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "consumed_items",
+   "fieldtype": "Table",
+   "label": "Consumed Items",
+   "options": "Consumed Item Details"
+  },
+  {
+   "fieldname": "section_break_gkvi",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "client_remarks",
+   "fieldtype": "Small Text",
+   "label": "Client Remarks"
+  },
+  {
+   "fieldname": "client_signature",
+   "fieldtype": "Signature",
+   "label": "Client Signature"
+  },
+  {
+   "fieldname": "column_break_9xrw",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Draft",
+   "fieldname": "job_status",
+   "fieldtype": "Select",
+   "label": "Job Status",
+   "options": "Draft\nIn Progress\nCompleted"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-05-15 15:36:52.449590",
+ "modified_by": "Administrator",
+ "module": "Field Service",
+ "name": "Job Order",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
